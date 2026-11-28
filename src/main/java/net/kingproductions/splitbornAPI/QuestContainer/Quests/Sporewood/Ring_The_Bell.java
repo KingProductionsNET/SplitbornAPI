@@ -37,15 +37,15 @@ public class Ring_The_Bell extends QuestPreset {
 
     @Override
     public List<String> inQuestDescriptionText() {
-        return List.of(
-                "§7Wear full §dCharoom Armor",
-                "§7and have at least §b260 §cAttack Damage§7."
-        );
+        return List.of();
     }
 
     @Override
     public List<String> inventoryDescriptionText() {
-        return List.of();
+        return List.of(
+                "§7Wear full §dCharoom Armor",
+                "§7and have at least §b260 §cAttack Damage§7."
+        );
     }
 
     @Override
