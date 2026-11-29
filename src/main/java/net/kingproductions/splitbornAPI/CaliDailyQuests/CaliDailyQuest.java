@@ -13,6 +13,7 @@ public enum CaliDailyQuest {
             100,
             List.of("§7Kill §a" + 50 + " §7Mobs"),
             null,
+            1,
             15
     ),
     GLEAM_HUNTER(
@@ -21,6 +22,7 @@ public enum CaliDailyQuest {
             100,
             List.of("§7Kill §a" + 20 + " §6Gleam Bugs§"),
             Mob_ID.GLEAM_BUG,
+            1,
             15
     ),
     PRACTICE_DUMMY_HUNTER(
@@ -29,6 +31,7 @@ public enum CaliDailyQuest {
             100,
             List.of("§7Kill §a" + 100 + " §ePractice Dummies"),
             Mob_ID.PRACTICE_DUMMY,
+            1,
             15
     ),
 
@@ -38,6 +41,7 @@ public enum CaliDailyQuest {
             1,
             List.of("§7Kill §4Moltaso"),
             Mob_ID.MOLTASO,
+            1,
             1
     ),
 
@@ -47,6 +51,7 @@ public enum CaliDailyQuest {
             200,
             List.of("§7Mine §a" + 200 + " §eScrap Ores"),
             Block_ID.SCRAP_ORE,
+            1,
             1
     ),
     SPARK_MINER(
@@ -55,6 +60,7 @@ public enum CaliDailyQuest {
             200,
             List.of("§7Mine §a" + 200 + " §eSpark Ores"),
             Block_ID.SPARK_ORE,
+            1,
             1
     ),
     SUNSTONE_MINER(
@@ -63,6 +69,7 @@ public enum CaliDailyQuest {
             200,
             List.of("§7Mine §a" + 200 + " §eSunstones"),
             Block_ID.SUNSTONE,
+            1,
             1
     ),
 
@@ -72,6 +79,7 @@ public enum CaliDailyQuest {
             100,
             List.of("§7Make §a" + 100 + " §7catches"),
             null,
+            1,
             1
     ),
 
@@ -81,6 +89,7 @@ public enum CaliDailyQuest {
             14,
             List.of("§7Water " + 14 + " §aSappling §7in §eDryoak"),
             null,
+            1,
             1
     );
 
