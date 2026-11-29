@@ -90,14 +90,16 @@ public enum CaliDailyQuest {
     private final QuestType questType;
     private final Object object;
     private final int maxLevel;
+    private final int minLevel;
 
-    CaliDailyQuest(QuestType questType, String DisplayName, int Amount, List<String> list, Object o, int maxLevel){
+    CaliDailyQuest(QuestType questType, String DisplayName, int Amount, List<String> list, Object o, int minLevel, int maxLevel){
         this.description = list;
         this.displayName = DisplayName;
         this.Amount = Amount;
         this.questType = questType;
         this.object = o;
         this.maxLevel = maxLevel;
+        this.minLevel = minLevel;
     }
 
     public String getDisplayName(){
@@ -117,5 +119,8 @@ public enum CaliDailyQuest {
     }
     public int getMaxLevel() {
         return maxLevel;
+    }
+    public int getMinLevel() {
+        return minLevel;
     }
 }
