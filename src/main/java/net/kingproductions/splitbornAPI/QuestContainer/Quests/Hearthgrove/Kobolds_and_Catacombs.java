@@ -32,7 +32,7 @@ public class Kobolds_and_Catacombs extends QuestPreset {
 
     @Override
     public Material displayMaterial() {
-        return Material.EMERALD;
+        return Material.GOLD_NUGGET;
     }
 
     @Override
@@ -42,7 +42,9 @@ public class Kobolds_and_Catacombs extends QuestPreset {
 
     @Override
     public List<String> inventoryDescriptionText() {
-        return List.of();
+        return List.of(
+                "§7Sell §bone §6item §7at a §aGoblin§7."
+        );
     }
 
     @Override

@@ -139,6 +139,8 @@ public class QuestCreator {
         set.add(new S_Rank_Hunter().build());
         set.add(new Conquer_Britannia().build());
         set.add(new Ring_The_Bell().build());
+        set.add(new Ya_like_Jazz().build());
+        set.add(new Kobolds_and_Catacombs().build());
 
         return set;
     }
