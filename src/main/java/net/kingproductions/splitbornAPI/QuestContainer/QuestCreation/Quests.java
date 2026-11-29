@@ -102,6 +102,8 @@ public enum Quests {
     S_RANK_HUNTER,
     CONQUER_BRITANNIA,
     RING_THE_BELL,
+    KOBOLDS_AND_CATACOMBS,
+    YA_LIKE_JAZZ,
 
     DEFAULT_NONE;
 }

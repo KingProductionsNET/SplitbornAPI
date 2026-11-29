@@ -107,6 +107,8 @@ public class QUEST_REWARDS_DATA {
         if (quest.equals(Quests.FIRST_BABY_STEPS)) gleamReward = 20;
         if (quest.equals(Quests.CONQUER_BRITANNIA)) gleamReward = 20;
         if (quest.equals(Quests.S_RANK_HUNTER)) gleamReward = 20;
+        if (quest.equals(Quests.YA_LIKE_JAZZ)) gleamReward = 20;
+        if (quest.equals(Quests.KOBOLDS_AND_CATACOMBS)) gleamReward = 20;
 
         return gleamReward;
     }
@@ -207,6 +209,8 @@ public class QUEST_REWARDS_DATA {
         if (quest.equals(Quests.CONQUER_BRITANNIA)) xpReward = 300;
         if (quest.equals(Quests.S_RANK_HUNTER)) xpReward = 300;
         if (quest.equals(Quests.RING_THE_BELL)) xpReward = 300;
+        if (quest.equals(Quests.YA_LIKE_JAZZ)) xpReward = 300;
+        if (quest.equals(Quests.KOBOLDS_AND_CATACOMBS)) xpReward = 300;
 
         return xpReward;
     }
