@@ -12,21 +12,24 @@ public enum CaliDailyQuest {
             "§cMob Hunter",
             300,
             List.of("§7Kill §a" + 300 + " §7Mobs"),
-            null
+            null,
+            1
     ),
     GLEAM_HUNTER(
             QuestType.KILL,
             "§6Gleam Bug Hunter",
             100,
             List.of("§7Kill §a" + 100 + " §6Gleam Bugs§"),
-            Mob_ID.GLEAM_BUG
+            Mob_ID.GLEAM_BUG,
+            1
     ),
     PRACTICE_DUMMY_HUNTER(
             QuestType.KILL,
             "§ePractice Dummy Hunter",
             100,
             List.of("§7Kill §a" + 100 + " §ePractice Dummies"),
-            Mob_ID.PRACTICE_DUMMY
+            Mob_ID.PRACTICE_DUMMY,
+            1
     ),
 
     MOLTASO_SLAYER(
@@ -34,7 +37,8 @@ public enum CaliDailyQuest {
             "§4Moltaso Slayer",
             1,
             List.of("§7Kill §4Moltaso"),
-            Mob_ID.MOLTASO
+            Mob_ID.MOLTASO,
+            1
     ),
 
     SCRAP_MINER(
@@ -42,21 +46,24 @@ public enum CaliDailyQuest {
             "§aScrap Miner",
             200,
             List.of("§7Mine §a" + 200 + " §eScrap Ores"),
-            Block_ID.SCRAP_ORE
+            Block_ID.SCRAP_ORE,
+            1
     ),
     SPARK_MINER(
             QuestType.MINING,
             "§aSpark Miner",
             200,
             List.of("§7Mine §a" + 200 + " §eSpark Ores"),
-            Block_ID.SPARK_ORE
+            Block_ID.SPARK_ORE,
+            1
     ),
     SUNSTONE_MINER(
             QuestType.MINING,
             "§aSunstone Miner",
             200,
             List.of("§7Mine §a" + 200 + " §eSunstones"),
-            Block_ID.SUNSTONE
+            Block_ID.SUNSTONE,
+            1
     ),
 
     FISHERMAN(
@@ -64,7 +71,8 @@ public enum CaliDailyQuest {
             "§bFisherman",
             100,
             List.of("§7Make §a" + 100 + " §7catches"),
-            null
+            null,
+            1
     ),
 
     DROP_OF_HOPE(
@@ -72,7 +80,8 @@ public enum CaliDailyQuest {
             "§bDrop Of Hope",
             14,
             List.of("§7Water " + 14 + " §aSappling §7in §eDryoak"),
-            null
+            null,
+            1
     );
 
     private final List<String> description;
@@ -80,13 +89,15 @@ public enum CaliDailyQuest {
     private final int Amount;
     private final QuestType questType;
     private final Object object;
+    private final int maxLevel;
 
-    CaliDailyQuest(QuestType questType, String DisplayName, int Amount, List<String> list, Object o){
+    CaliDailyQuest(QuestType questType, String DisplayName, int Amount, List<String> list, Object o, int maxLevel){
         this.description = list;
         this.displayName = DisplayName;
         this.Amount = Amount;
         this.questType = questType;
         this.object = o;
+        this.maxLevel = maxLevel;
     }
 
     public String getDisplayName(){
@@ -103,5 +114,8 @@ public enum CaliDailyQuest {
     }
     public Object getObject(){
         return object;
+    }
+    public int getMaxLevel() {
+        return maxLevel;
     }
 }
