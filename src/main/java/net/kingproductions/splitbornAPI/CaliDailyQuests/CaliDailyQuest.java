@@ -10,18 +10,18 @@ public enum CaliDailyQuest {
     HUNTER(
             QuestType.KILL,
             "§cMob Hunter",
-            300,
-            List.of("§7Kill §a" + 300 + " §7Mobs"),
+            100,
+            List.of("§7Kill §a" + 50 + " §7Mobs"),
             null,
-            1
+            15
     ),
     GLEAM_HUNTER(
             QuestType.KILL,
             "§6Gleam Bug Hunter",
             100,
-            List.of("§7Kill §a" + 100 + " §6Gleam Bugs§"),
+            List.of("§7Kill §a" + 20 + " §6Gleam Bugs§"),
             Mob_ID.GLEAM_BUG,
-            1
+            15
     ),
     PRACTICE_DUMMY_HUNTER(
             QuestType.KILL,
@@ -29,7 +29,7 @@ public enum CaliDailyQuest {
             100,
             List.of("§7Kill §a" + 100 + " §ePractice Dummies"),
             Mob_ID.PRACTICE_DUMMY,
-            1
+            15
     ),
 
     MOLTASO_SLAYER(
