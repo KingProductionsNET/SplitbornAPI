@@ -259,9 +259,9 @@ public enum CaliDailyQuest {
     CROAKLE(
             QuestType.KILL,
             "§2Croakle",
-            50,
-            List.of("§7Kill §a" + 50 + " §2Croakle"),
-            Mob_ID.PRACTICE_DUMMY,
+            25,
+            List.of("§7Kill §a" + 25 + " §2Croakle"),
+            Mob_ID.CROAKLE,
             19,
             200
     ),
