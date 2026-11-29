@@ -211,7 +211,7 @@ public enum CaliDailyQuest {
             "§5Abyss Crawler Killer II",
             75,
             List.of("§7Kill §a" + 75 + " §5Abyss Crawler"),
-            Mob_ID.UMBRAL,
+            Mob_ID.ABYSS_CRAWLER,
             30,
             200
     ),
@@ -231,7 +231,7 @@ public enum CaliDailyQuest {
             "§5Riftwatcher Watching",
             3,
             List.of("§7Kill §a" + 3 + " §5Riftwatcher"),
-            Mob_ID.VOIDSCARRED_CHAMPION,
+            Mob_ID.RIFTWATCHER,
             15,
             200
     ),
@@ -301,7 +301,7 @@ public enum CaliDailyQuest {
             "§4Ember Ore I",
             30,
             List.of("§7Mine §a" + 30 + " §4Ember Ore"),
-            Block_ID.SUNSTONE,
+            Block_ID.EMBER_ORE,
             21,
             29
     ),
@@ -481,7 +481,7 @@ public enum CaliDailyQuest {
             "§5Sporebrute",
             10,
             List.of("§7Kill §a" + 10 + " §5Sporebrute"),
-            Mob_ID.SPORELING,
+            Mob_ID.SPOREBRUTE,
             30,
             200
     ),
