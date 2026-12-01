@@ -18,6 +18,7 @@ import net.kingproductions.splitbornAPI.StatContainer.Stat;
 import net.kingproductions.splitbornAPI.VoidGateContainer.VOID_GATE_ID;
 import org.bukkit.Effect;
 import org.bukkit.EntityEffect;
+import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 
@@ -223,6 +224,7 @@ public class CategoryRewardBuilder {
             DatabankPath = DATABANK_PATHS.COMPLETED_QUEST_PATH_.toString();
             inputAssistForDatabank = quest.toString();
 
+            SplitbornAPI.getHelper().playCustomTotemPop(player, new ItemStack(Material.MUSIC_DISC_PIGSTEP));
             player.sendEntityEffect(EntityEffect.TOTEM_RESURRECT, player);
         }
         if (reason.equals(REWARD_REASON.AREA)){
