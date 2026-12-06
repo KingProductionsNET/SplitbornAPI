@@ -1753,5 +1753,6 @@ public interface HelperProvider {
     void grantAreaKey(Player player);
     String getAreaKeySymbol();
     NamedTextColor convertBukkitChatColorToNamedTextColor(ChatColor chatColor);
+    int getDistance(Location loc_1, Location loc_2);
 
 }
