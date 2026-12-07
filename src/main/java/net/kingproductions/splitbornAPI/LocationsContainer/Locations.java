@@ -22,5 +22,6 @@ public enum Locations {
     Ochrefall,
     The_Unfound,
     Doomrest,
-    Sunreach
+    Sunreach,
+    The_Folds_Secret
 }
