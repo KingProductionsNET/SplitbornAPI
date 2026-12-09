@@ -105,6 +105,7 @@ public enum Quests {
     KOBOLDS_AND_CATACOMBS,
     YA_LIKE_JAZZ,
     WHISPERS_FROM_BELOW,
+    INFORM_GRUG,
 
     DEFAULT_NONE;
 }
