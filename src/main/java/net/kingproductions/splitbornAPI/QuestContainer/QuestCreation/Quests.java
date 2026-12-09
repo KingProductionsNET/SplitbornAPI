@@ -104,6 +104,7 @@ public enum Quests {
     RING_THE_BELL,
     KOBOLDS_AND_CATACOMBS,
     YA_LIKE_JAZZ,
+    WHISPERS_FROM_BELOW,
 
     DEFAULT_NONE;
 }

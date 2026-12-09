@@ -26,6 +26,7 @@ public enum EmblemID {
     Beta_Tester,
     Greenweather,
     Reaper,
-    Big_Spender
+    Big_Spender,
+    The_Forgotten
 
 }

@@ -14,6 +14,9 @@ public enum TalentID {
     MOLTEN_SLAYER,
     DRYOAKS_BLESSING,
     FREE_PASSAGE,
-    SWIFTSTEP
+    SWIFTSTEP,
+
+    BEYOND_OF_WAITING,
+
 
 }

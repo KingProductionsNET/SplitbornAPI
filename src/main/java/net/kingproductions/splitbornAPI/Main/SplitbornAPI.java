@@ -5,6 +5,7 @@ import net.kingproductions.splitbornAPI.BanContainer.PunishProvider;
 import net.kingproductions.splitbornAPI.BlockInteractionContainer.BlockInteraction;
 import net.kingproductions.splitbornAPI.CommandBlockContainer.CommandBlockProvider;
 import net.kingproductions.splitbornAPI.CosmeticTourContainer.CosmeticTour;
+import net.kingproductions.splitbornAPI.Cutscene.Cutscene;
 import net.kingproductions.splitbornAPI.FishingContainer.FishingProvider;
 import net.kingproductions.splitbornAPI.HelperContainer.HelperProvider;
 import net.kingproductions.splitbornAPI.HideManagerContainer.HideManager;
@@ -182,6 +183,8 @@ public final class SplitbornAPI extends JavaPlugin {
         Bukkit.getPluginManager().registerEvents(new One_Time_Reward_Inventory(), this);
         Bukkit.getPluginManager().registerEvents(new CosmeticTour(), this);
 
+        Cutscene.init(this);
+
         QuestCreator.sendDataToCore();
 
         Bukkit.getScheduler().runTask(plugin, () ->{
@@ -192,6 +195,6 @@ public final class SplitbornAPI extends JavaPlugin {
 
     @Override
     public void onDisable() {
-
+        Cutscene.shutdown();
     }
 }

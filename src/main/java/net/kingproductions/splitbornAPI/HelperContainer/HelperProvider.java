@@ -11,6 +11,7 @@ import net.kingproductions.splitbornAPI.LocationsContainer.Locations;
 import net.kingproductions.splitbornAPI.MiningContainer.Block_ID;
 import net.kingproductions.splitbornAPI.MobContainer.MobCategory;
 import net.kingproductions.splitbornAPI.MobContainer.Mob_ID;
+import net.kingproductions.splitbornAPI.NPC.NPC_ID;
 import net.kingproductions.splitbornAPI.PerkContainer.PerkID;
 import net.kingproductions.splitbornAPI.RankContainer.Ranks;
 import net.kingproductions.splitbornAPI.RarityContainer.Rarities;
@@ -1754,5 +1755,9 @@ public interface HelperProvider {
     String getAreaKeySymbol();
     NamedTextColor convertBukkitChatColorToNamedTextColor(ChatColor chatColor);
     int getDistance(Location loc_1, Location loc_2);
+    void boostAway(Player player, Location center, double strength, double height);
+
+    @Nullable
+    Mannequin getNPCAsEntity(NPC_ID npcId);
 
 }
