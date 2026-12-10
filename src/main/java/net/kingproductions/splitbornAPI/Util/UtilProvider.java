@@ -5,6 +5,7 @@ import org.bson.Document;
 import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.Particle;
+import org.bukkit.block.data.BlockData;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.ItemDisplay;
 import org.bukkit.entity.Player;
@@ -12,6 +13,7 @@ import org.bukkit.entity.TextDisplay;
 import org.bukkit.inventory.ItemStack;
 
 import java.util.List;
+import java.util.Set;
 import java.util.UUID;
 import java.util.function.Consumer;
 
@@ -47,6 +49,7 @@ public interface UtilProvider {
      * @param resend If true, the block wil be resent after its being clicked.
      */
     void sendPacketBlock(Player player, Location location, Material material, boolean preventInteraction, boolean resend);
+    void sendPacketBlock(Player player, Location location, BlockData blockData, boolean preventInteraction, boolean resend);
 
     /**
      *
