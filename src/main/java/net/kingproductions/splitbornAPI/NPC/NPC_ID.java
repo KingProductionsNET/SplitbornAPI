@@ -65,5 +65,6 @@ public enum NPC_ID {
     SOLVAR,
     AMETRA,
     GURG,
-    BEE_WHISPERER
+    BEE_WHISPERER,
+    GEORG
 }

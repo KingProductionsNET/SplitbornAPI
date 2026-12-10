@@ -6,11 +6,7 @@ import com.github.retrooper.packetevents.protocol.entity.data.EntityDataTypes;
 import com.github.retrooper.packetevents.protocol.entity.type.EntityTypes;
 import com.github.retrooper.packetevents.util.Vector3d;
 import com.github.retrooper.packetevents.wrapper.PacketWrapper;
-import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerCamera;
-import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerDestroyEntities;
-import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerEntityMetadata;
-import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerEntityTeleport;
-import com.github.retrooper.packetevents.wrapper.play.server.WrapperPlayServerSpawnEntity;
+import com.github.retrooper.packetevents.wrapper.play.server.*;
 import org.bukkit.Bukkit;
 import org.bukkit.GameMode;
 import org.bukkit.Location;
@@ -73,6 +69,23 @@ public final class Cutscene {
         plugin = owner;
         events = new Events();
         Bukkit.getPluginManager().registerEvents(events, owner);
+    }
+
+    private static void setHandHidden(Player player, boolean hidden) {
+        float gameMode = hidden ? 3f : switch (player.getGameMode()) {
+            case SURVIVAL -> 0f;
+            case CREATIVE -> 1f;
+            case ADVENTURE -> 2f;
+            case SPECTATOR -> 3f;
+        };
+
+        PacketEvents.getAPI().getPlayerManager().sendPacket(
+                player,
+                new WrapperPlayServerChangeGameState(
+                        WrapperPlayServerChangeGameState.Reason.CHANGE_GAME_MODE,
+                        gameMode
+                )
+        );
     }
 
     public static void shutdown() {
@@ -179,6 +192,7 @@ public final class Cutscene {
         ACTIVE.put(player.getUniqueId(), session);
         try {
             session.begin();
+            setHandHidden(player, true);
         } catch (RuntimeException exception) {
             session.finish(false, player.isOnline(), false);
             throw exception;
@@ -193,7 +207,9 @@ public final class Cutscene {
     public static void stop(Player player) {
         requireMainThread();
         Session session = ACTIVE.get(player.getUniqueId());
-        if (session != null) session.finish(false, player.isOnline(), true);
+        if (session != null){
+            session.finish(false, player.isOnline(), true);
+        }
     }
 
     private record Step(Location target, int ticks) {}
@@ -222,7 +238,6 @@ public final class Cutscene {
         private boolean ending;
         private boolean closed;
 
-        @SuppressWarnings("deprecation")
         private Session(Cutscene builder) {
             player = builder.player;
             owner = plugin;
@@ -344,6 +359,8 @@ public final class Cutscene {
                 } catch (RuntimeException exception) {
                     owner.getLogger().log(Level.WARNING, "Could not remove cutscene camera", exception);
                 }
+
+                setHandHidden(player, false);
             }
 
             if (callback) {

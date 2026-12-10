@@ -141,6 +141,8 @@ public class QuestCreator {
         set.add(new Ring_The_Bell().build());
         set.add(new Ya_like_Jazz().build());
         set.add(new Kobolds_and_Catacombs().build());
+        set.add(new Inform_Grug().build());
+        set.add(new Whispers_From_Below().build());
 
         return set;
     }
