@@ -13,6 +13,7 @@ public class MiningEvent extends Event implements Cancellable {
     private final Player player;
     private final Block_ID blockId;
     private final Location location;
+    private int overwrittenMaxExcavationSpeed = -1;
     private boolean cancelled;
 
     public MiningEvent(Player player, Location loc, Block_ID blockId, boolean cancelled) {
@@ -28,6 +29,9 @@ public class MiningEvent extends Event implements Cancellable {
     public Block_ID getBlockID(){
         return blockId;
     }
+    public void overwriteMaxExcavationSpeed(int amount){
+        overwrittenMaxExcavationSpeed = amount;
+    }
 
     /**
      *
@@ -35,6 +39,9 @@ public class MiningEvent extends Event implements Cancellable {
      */
     public Location getLocation(){
         return location;
+    }
+    public int getOverwrittenMaxExcavationSpeed(){
+        return overwrittenMaxExcavationSpeed;
     }
 
     @Override

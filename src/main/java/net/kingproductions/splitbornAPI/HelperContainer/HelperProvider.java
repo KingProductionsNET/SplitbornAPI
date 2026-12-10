@@ -1760,4 +1760,6 @@ public interface HelperProvider {
     @Nullable
     Mannequin getNPCAsEntity(NPC_ID npcId);
 
+    List<Material> getMinableMaterialsInLocation(Locations location);
+
 }
