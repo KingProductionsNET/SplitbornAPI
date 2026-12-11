@@ -107,6 +107,7 @@ public enum Quests {
     WHISPERS_FROM_BELOW,
     INFORM_GRUG,
     A_BREATH_OF_FREEDOM,
+    A_RARE_SIGHT,
 
     DEFAULT_NONE;
 }

@@ -66,5 +66,6 @@ public enum NPC_ID {
     AMETRA,
     GURG,
     BEE_WHISPERER,
-    GEORG
+    GEORG,
+    HAZEL
 }

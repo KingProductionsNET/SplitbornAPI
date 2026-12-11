@@ -16,6 +16,7 @@ public enum Block_ID {
     VERDANT_BLOOM,
     PALE_AMETHYST,
     PROSPECTORS_EMERALD,
-    CHAMADA_VINES
+    CHAMADA_VINES,
+    SAND
 
 }

@@ -25,6 +25,7 @@ import net.kingproductions.splitbornAPI.QuestContainer.Quests.Ochrefall.Cracklin
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.Ochrefall.Dusty_Caves;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.Sporewood.*;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.SunkenTrenches.Cave_Visit;
+import net.kingproductions.splitbornAPI.QuestContainer.Quests.Sunreach.A_Rare_Sight;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.Sunreach.Get_the_Chunky;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.Sunreach.Radioactive_Ground;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.Sunreach.Shiny_Stone;
@@ -146,6 +147,7 @@ public class QuestCreator {
         set.add(new Inform_Grug().build());
         set.add(new Whispers_From_Below().build());
         set.add(new A_Breath_Of_Freedom().build());
+        set.add(new A_Rare_Sight().build());
 
         return set;
     }
