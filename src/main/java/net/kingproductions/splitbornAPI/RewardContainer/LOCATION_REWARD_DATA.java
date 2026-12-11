@@ -72,7 +72,9 @@ public class LOCATION_REWARD_DATA {
         if (location.equals(Locations.Sunreach)){
             gleamReward = 10;
         }
-
+        if (location.equals(Locations.The_Folds_Secret)){
+            gleamReward = 10;
+        }
 
         return gleamReward;
     }
@@ -136,6 +138,9 @@ public class LOCATION_REWARD_DATA {
             xpReward = 100;
         }
         if (location.equals(Locations.Sunreach)){
+            xpReward = 100;
+        }
+        if (location.equals(Locations.The_Folds_Secret)){
             xpReward = 100;
         }
 

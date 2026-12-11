@@ -47,6 +47,7 @@ public class CURIOSITIES_REWARD_DATA {
         if (curiosities.equals(Curiosities.GAMMA_RAYS)) gleamReward = 10;
         if (curiosities.equals(Curiosities.COLWATCHER)) gleamReward = 10;
         if (curiosities.equals(Curiosities.GARBAGE_MAN)) gleamReward = 10;
+        if (curiosities.equals(Curiosities.TOXIC_FIRE)) gleamReward = 10;
 
         return gleamReward;
     }
@@ -88,6 +89,7 @@ public class CURIOSITIES_REWARD_DATA {
         if (curiosities.equals(Curiosities.COLWATCHER)) xpReward = 100;
         if (curiosities.equals(Curiosities.GARBAGE_MAN)) xpReward = 100;
         if (curiosities.equals(Curiosities.SCARED_CHUP)) xpReward = 100;
+        if (curiosities.equals(Curiosities.TOXIC_FIRE)) xpReward = 100;
 
         return xpReward;
     }
