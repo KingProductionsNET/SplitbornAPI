@@ -247,7 +247,12 @@ public enum DATABANK_PATHS {
     AREA_KEY,
     GIFT_AMOUNT,
 
-    MISTAKE_CHUROG,
+    GAVE_GEORGS_RESCUE_FLARE,
 
-    GAVE_GEORGS_RESCUE_FLARE
+    /**
+     * Mistakes were made, these paths ensure everything is correct!
+     */
+    MISTAKE_CHUROG,
+    MISTAKE_PIP_MINIGAME,
+
 }
