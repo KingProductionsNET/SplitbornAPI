@@ -7,9 +7,12 @@ import com.github.retrooper.packetevents.protocol.entity.type.EntityTypes;
 import com.github.retrooper.packetevents.util.Vector3d;
 import com.github.retrooper.packetevents.wrapper.PacketWrapper;
 import com.github.retrooper.packetevents.wrapper.play.server.*;
+import io.github.retrooper.packetevents.util.SpigotConversionUtil;
+import net.kingproductions.splitbornAPI.HideManagerContainer.HideManager;
 import org.bukkit.Bukkit;
 import org.bukkit.GameMode;
 import org.bukkit.Location;
+import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
@@ -27,16 +30,17 @@ import org.bukkit.event.player.PlayerMoveEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.event.player.PlayerTeleportEvent;
 import org.bukkit.event.server.PluginDisableEvent;
+import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.scheduler.BukkitTask;
 
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.logging.Level;
 
 public final class Cutscene {
@@ -44,7 +48,7 @@ public final class Cutscene {
     private static final int TELEPORT_DURATION_INDEX = 10;
     private static final int MAX_INTERPOLATION = 59;
     private static final double MAX_PACKET_DISTANCE = 32.0;
-    private static final Map<UUID, Session> ACTIVE = new HashMap<>();
+    private static final Map<UUID, Session> ACTIVE = new ConcurrentHashMap<>();
     private static Plugin plugin;
     private static Events events;
 
@@ -71,6 +75,15 @@ public final class Cutscene {
         Bukkit.getPluginManager().registerEvents(events, owner);
     }
 
+    public static void setPumpkinOverlay(Player player, boolean enabled) {
+        ItemStack helmet = enabled ? new ItemStack(Material.CARVED_PUMPKIN) : player.getInventory().getHelmet();
+
+        if (helmet == null) {
+            helmet = new ItemStack(Material.AIR);
+        }
+        PacketEvents.getAPI().getPlayerManager().sendPacket(player, new WrapperPlayServerSetPlayerInventory(39, SpigotConversionUtil.fromBukkitItemStack(helmet)));
+    }
+
     private static void setHandHidden(Player player, boolean hidden) {
         float gameMode = hidden ? 3f : switch (player.getGameMode()) {
             case SURVIVAL -> 0f;
@@ -79,13 +92,7 @@ public final class Cutscene {
             case SPECTATOR -> 3f;
         };
 
-        PacketEvents.getAPI().getPlayerManager().sendPacket(
-                player,
-                new WrapperPlayServerChangeGameState(
-                        WrapperPlayServerChangeGameState.Reason.CHANGE_GAME_MODE,
-                        gameMode
-                )
-        );
+        PacketEvents.getAPI().getPlayerManager().sendPacket(player, new WrapperPlayServerChangeGameState(WrapperPlayServerChangeGameState.Reason.CHANGE_GAME_MODE, gameMode));
     }
 
     public static void shutdown() {
@@ -193,6 +200,12 @@ public final class Cutscene {
         try {
             session.begin();
             setHandHidden(player, true);
+            HideManager.HideEntityForUnworthy(player, player);
+            setPumpkinOverlay(player, true);
+
+            Bukkit.getScheduler().runTaskLater(plugin, () ->{
+                setPumpkinOverlay(player, false);
+            }, 20);
         } catch (RuntimeException exception) {
             session.finish(false, player.isOnline(), false);
             throw exception;
@@ -200,8 +213,11 @@ public final class Cutscene {
     }
 
     public static boolean isPlaying(Player player) {
-        requireMainThread();
-        return ACTIVE.containsKey(player.getUniqueId());
+        return isPlaying(player.getUniqueId());
+    }
+
+    public static boolean isPlaying(UUID uuid) {
+        return uuid != null && ACTIVE.containsKey(uuid);
     }
 
     public static void stop(Player player) {
@@ -343,6 +359,8 @@ public final class Cutscene {
         }
 
         private void finish(boolean completed, boolean sendCleanup, boolean callback) {
+            setPumpkinOverlay(player, false);
+
             if (closed) return;
             closed = true;
             ACTIVE.remove(player.getUniqueId(), this);
@@ -361,6 +379,8 @@ public final class Cutscene {
                 }
 
                 setHandHidden(player, false);
+                HideManager.UnhideEntityForEveryone(player);
+                setPumpkinOverlay(player, false);
             }
 
             if (callback) {

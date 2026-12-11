@@ -1,4 +1,4 @@
-package net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Fold;
+package net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Folds_Secret;
 
 import net.kingproductions.splitbornAPI.LocationsContainer.Locations;
 import net.kingproductions.splitbornAPI.NPC.NPC_ID;

@@ -1761,5 +1761,6 @@ public interface HelperProvider {
     Mannequin getNPCAsEntity(NPC_ID npcId);
 
     List<Material> getMinableMaterialsInLocation(Locations location);
+    void sendPacketText(Player player, TextDisplay display, Component text);
 
 }

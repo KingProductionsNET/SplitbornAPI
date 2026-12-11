@@ -29,6 +29,8 @@ import net.kingproductions.splitbornAPI.QuestContainer.Quests.Sunreach.Get_the_C
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.Sunreach.Radioactive_Ground;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.Sunreach.Shiny_Stone;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Fold.*;
+import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Folds_Secret.A_Breath_Of_Freedom;
+import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Folds_Secret.Whispers_From_Below;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Unfound.Oil_Rigs;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
@@ -143,6 +145,7 @@ public class QuestCreator {
         set.add(new Kobolds_and_Catacombs().build());
         set.add(new Inform_Grug().build());
         set.add(new Whispers_From_Below().build());
+        set.add(new A_Breath_Of_Freedom().build());
 
         return set;
     }

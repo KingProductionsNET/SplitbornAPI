@@ -106,6 +106,7 @@ public enum Quests {
     YA_LIKE_JAZZ,
     WHISPERS_FROM_BELOW,
     INFORM_GRUG,
+    A_BREATH_OF_FREEDOM,
 
     DEFAULT_NONE;
 }

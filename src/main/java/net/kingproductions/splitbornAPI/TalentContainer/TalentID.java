@@ -17,6 +17,6 @@ public enum TalentID {
     SWIFTSTEP,
 
     BEYOND_OF_WAITING,
-
+    TOXIC_ADAPTION
 
 }
