@@ -75,6 +75,8 @@ public class NPC_REWARD_DATA {
         if (npcId.equals(NPC_ID.AMETRA)) gleamReward = 10;
         if (npcId.equals(NPC_ID.GURG)) gleamReward = 10;
         if (npcId.equals(NPC_ID.BEE_WHISPERER)) gleamReward = 10;
+        if (npcId.equals(NPC_ID.GEORG)) gleamReward = 10;
+        if (npcId.equals(NPC_ID.HAZEL)) gleamReward = 2000;
 
         return gleamReward;
     }
@@ -143,6 +145,8 @@ public class NPC_REWARD_DATA {
         if (npcId.equals(NPC_ID.AMETRA)) xpReward = 300;
         if (npcId.equals(NPC_ID.GURG)) xpReward = 300;
         if (npcId.equals(NPC_ID.BEE_WHISPERER)) xpReward = 300;
+        if (npcId.equals(NPC_ID.GEORG)) xpReward = 300;
+        if (npcId.equals(NPC_ID.HAZEL)) xpReward = 2000;
 
         return xpReward;
     }
