@@ -112,6 +112,7 @@ public class QUEST_REWARDS_DATA {
         if (quest.equals(Quests.INFORM_GRUG)) gleamReward = 20;
         if (quest.equals(Quests.WHISPERS_FROM_BELOW)) gleamReward = 20;
         if (quest.equals(Quests.A_RARE_SIGHT)) gleamReward = 20;
+        if (quest.equals(Quests.A_BREATH_OF_FREEDOM)) gleamReward = 20;
 
         return gleamReward;
     }
@@ -217,6 +218,7 @@ public class QUEST_REWARDS_DATA {
         if (quest.equals(Quests.INFORM_GRUG)) xpReward = 300;
         if (quest.equals(Quests.WHISPERS_FROM_BELOW)) xpReward = 300;
         if (quest.equals(Quests.A_RARE_SIGHT)) xpReward = 1000;
+        if (quest.equals(Quests.A_BREATH_OF_FREEDOM)) xpReward = 300;
 
         return xpReward;
     }

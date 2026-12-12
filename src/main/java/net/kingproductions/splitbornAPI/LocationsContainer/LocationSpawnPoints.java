@@ -53,7 +53,7 @@ public class LocationSpawnPoints {
         Unfound_Spawn = new Location(world_splitborn, -100.5,70,392.3,90,0);
 
         Sunreach_Spawn = new Location(world_splitborn, 46.5, 108, 67.5, 40, 0);
-        The_Folds_Secret = new Location(world_splitborn, 96.5, 81, 195.5, -45, 0);
+        The_Folds_Secret = new Location(world_splitborn, 77.5, 62, 199.5, 90, 0);
 
         SPAWN_POINTS.put(Locations.Hearthgrove, Hearthgrove_Spawn);
         SPAWN_POINTS.put(Locations.The_Fold, The_Fold_Spawn);
