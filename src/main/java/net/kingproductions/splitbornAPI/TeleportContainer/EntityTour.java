@@ -1,5 +1,6 @@
 package net.kingproductions.splitbornAPI.TeleportContainer;
 
+import net.kingproductions.splitbornAPI.Particles.PL;
 import org.bukkit.Location;
 import org.bukkit.Particle;
 import org.bukkit.entity.Entity;
@@ -48,6 +49,10 @@ public class EntityTour {
                         this.cancel();
                     }
                     return;
+                }
+
+                if (OptionalParticles != null){
+                    PL.spawn(shuttle.getLocation(), OptionalParticles);
                 }
 
                 for (int j = 0; j < speed && currentPoint <= points; j++) {
