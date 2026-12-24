@@ -16,4 +16,5 @@ public enum ACHIEVEMENT_ID {
     MINIMALIST,
     JUYE,
     STONESGATE,
+
 }
