@@ -249,11 +249,10 @@ public enum DATABANK_PATHS {
 
     GAVE_GEORGS_RESCUE_FLARE,
 
-    SAGE_LAST_CLAIMED_DAYS,
     SAGE_DAY_CLAIMED,
 
     LOGIN_STREAK,
-
+    LAST_LOGIN_DAY,
 
     /**
      * Mistakes were made, these paths ensure everything is correct!

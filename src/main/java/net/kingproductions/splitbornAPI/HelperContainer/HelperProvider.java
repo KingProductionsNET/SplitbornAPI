@@ -1763,4 +1763,11 @@ public interface HelperProvider {
     List<Material> getMinableMaterialsInLocation(Locations location);
     void sendPacketText(Player player, TextDisplay display, Component text);
 
+    /**
+     * Starts adding every given item with the right amount onto the players account. Any items which can't fit will be transferred to their delivery box.
+     * @param player The player.
+     * @param items The items which will be added.
+     */
+    void applyItems(Player player, Map<Item_ID, Integer> items);
+
 }
