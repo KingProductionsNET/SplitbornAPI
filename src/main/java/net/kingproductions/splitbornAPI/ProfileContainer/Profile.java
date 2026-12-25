@@ -38,6 +38,9 @@ public interface Profile {
     void setGleams(int amount);
     void setGleams(int amount, GleamGainEvent.Source source);
 
+    void setIsLinkedWithDiscord(boolean b);
+    boolean isLinkedWithDiscord();
+
     void setMAX_HEALTH(int amount);
     void setSPEED(int amount);
     void setMAX_STAMINA(int amount);
