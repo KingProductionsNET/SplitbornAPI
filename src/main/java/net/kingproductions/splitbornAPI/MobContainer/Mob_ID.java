@@ -49,5 +49,7 @@ public enum Mob_ID {
     DEPTH_SOUL,
     HONEY_BEE,
 
-    CHUROG
+    CHUROG,
+
+    LOST_HORSE
 }
