@@ -108,6 +108,7 @@ public enum Quests {
     INFORM_GRUG,
     A_BREATH_OF_FREEDOM,
     A_RARE_SIGHT,
+    SHADES_OF_MYSTERY,
 
     DEFAULT_NONE;
 }

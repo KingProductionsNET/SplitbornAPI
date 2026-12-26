@@ -33,6 +33,7 @@ import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Fold.*;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Folds_Secret.A_Breath_Of_Freedom;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Folds_Secret.Whispers_From_Below;
 import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Unfound.Oil_Rigs;
+import net.kingproductions.splitbornAPI.QuestContainer.Quests.The_Unfound.Shades_Of_Mystery;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 
@@ -148,6 +149,7 @@ public class QuestCreator {
         set.add(new Whispers_From_Below().build());
         set.add(new A_Breath_Of_Freedom().build());
         set.add(new A_Rare_Sight().build());
+        set.add(new Shades_Of_Mystery().build());
 
         return set;
     }

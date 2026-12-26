@@ -201,11 +201,6 @@ public final class Cutscene {
             session.begin();
             setHandHidden(player, true);
             HideManager.HideEntityForUnworthy(player, player);
-            setPumpkinOverlay(player, true);
-
-            Bukkit.getScheduler().runTaskLater(plugin, () ->{
-                setPumpkinOverlay(player, false);
-            }, 20);
         } catch (RuntimeException exception) {
             session.finish(false, player.isOnline(), false);
             throw exception;
