@@ -255,6 +255,9 @@ public enum DATABANK_PATHS {
     LOGIN_STREAK,
     LAST_LOGIN_DAY,
 
+    ARROWS,
+    MAX_ARROWS,
+
     /**
      * Mistakes were made, these paths ensure everything is correct!
      */

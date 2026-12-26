@@ -68,5 +68,6 @@ public enum NPC_ID {
     BEE_WHISPERER,
     GEORG,
     HAZEL,
-    SAGE
+    SAGE,
+    LEYRO
 }

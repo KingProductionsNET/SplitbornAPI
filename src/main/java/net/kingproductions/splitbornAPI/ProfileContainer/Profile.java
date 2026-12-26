@@ -38,6 +38,12 @@ public interface Profile {
     void setGleams(int amount);
     void setGleams(int amount, GleamGainEvent.Source source);
 
+    void addArrows(int Amount);
+    void removeArrows(int Amount);
+    int getArrows();
+    int getMaxArrows();
+    void setMaxArrows(int MaxArrows);
+
     void setIsLinkedWithDiscord(boolean b);
     boolean isLinkedWithDiscord();
 

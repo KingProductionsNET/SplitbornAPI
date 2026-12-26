@@ -1769,5 +1769,6 @@ public interface HelperProvider {
      * @param items The items which will be added.
      */
     void applyItems(Player player, Map<Item_ID, Integer> items);
+    void refillArrows(Player player, int Amount);
 
 }
