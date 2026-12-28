@@ -88,6 +88,9 @@ public final class SplitbornAPI extends JavaPlugin {
     public static void initFishingSystem(FishingProvider f){
         fishingProvider = f;
     }
+    public static void initVoidGateSystem(voidGateSystem v){
+        voidGateSystem = v;
+    }
 
     public static Profile getProfile(UUID uuid) {
         if (profileProvider == null) {throw new API_NOT_FOUND(API_NOT_FOUND_STRING);}
