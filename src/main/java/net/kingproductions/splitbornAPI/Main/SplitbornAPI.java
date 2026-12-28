@@ -23,6 +23,7 @@ import net.kingproductions.splitbornAPI.QuestContainer.QuestCreation.QuestCreato
 import net.kingproductions.splitbornAPI.QuestContainer.QuestCreation.QuestProvider;
 import net.kingproductions.splitbornAPI.SupplyContainer.SupplySystemProvider;
 import net.kingproductions.splitbornAPI.Util.UtilProvider;
+import net.kingproductions.splitbornAPI.VoidGateContainer.voidGateSystem;
 import org.bukkit.Bukkit;
 import org.bukkit.World;
 import org.bukkit.inventory.ItemStack;
@@ -53,6 +54,7 @@ public final class SplitbornAPI extends JavaPlugin {
     private static PunishProvider punishProvider;
     private static SupplySystemProvider supplySystemProvider;
     private static FishingProvider fishingProvider;
+    private static voidGateSystem voidGateSystem;
 
     private static final List<SplitbornItemProvider> itemProviders = new ArrayList<>();
 
@@ -171,6 +173,14 @@ public final class SplitbornAPI extends JavaPlugin {
 
         return fishingProvider;
     }
+    public static voidGateSystem voidGateSys(){
+        if (voidGateSystem == null){
+            throw new API_NOT_FOUND(API_NOT_FOUND_STRING);
+        }
+
+        return voidGateSystem;
+    }
+
 
     @Override
     public void onEnable() {
