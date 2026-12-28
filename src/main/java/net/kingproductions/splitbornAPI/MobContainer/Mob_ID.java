@@ -51,5 +51,8 @@ public enum Mob_ID {
 
     CHUROG,
 
-    LOST_HORSE
+    LOST_HORSE,
+
+    FOLO,
+    DOLO
 }
