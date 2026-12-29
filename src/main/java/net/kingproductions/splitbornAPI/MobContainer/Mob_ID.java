@@ -54,5 +54,6 @@ public enum Mob_ID {
     LOST_HORSE,
 
     FOLO,
-    DOLO
+    DOLO,
+    CHEMIE
 }
