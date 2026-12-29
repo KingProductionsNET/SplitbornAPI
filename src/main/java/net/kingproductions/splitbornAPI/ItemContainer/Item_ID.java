@@ -409,5 +409,7 @@ public enum Item_ID {
     TOXIC_PARALYSIS,
 
     GEORGS_RESCUE_FLARE,
-    SAND
+    SAND,
+
+    BOUNCY_STICK
 }
