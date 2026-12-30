@@ -55,5 +55,7 @@ public enum Mob_ID {
 
     FOLO,
     DOLO,
-    CHEMIE
+    CHEMIE,
+    KUNDE,
+    LOGIE
 }
